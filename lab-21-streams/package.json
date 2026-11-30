@@ -1,0 +1,28 @@
+{
+  "name": "lab-21-streams",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab 21: Node.js streams (Readable, Writable, pipe/pipeline, Transform, object mode, backpressure, cancellation)",
+  "main": "stream-readable.js",
+  "scripts": {
+    "readable": "node stream-readable.js",
+    "writable": "node stream-writable.js",
+    "pipe": "node stream-pipe.js",
+    "transform": "node stream-transform.js",
+    "pipeline": "node stream-pipeline.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "nodejs",
+    "streams",
+    "pipeline",
+    "transform",
+    "backpressure",
+    "lab"
+  ],
+  "author": "Evdokimov Vladislav Evgenievich, group 478",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
