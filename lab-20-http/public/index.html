@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Статика — лабораторная 20</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <span class="badge">/static/index.html</span>
+    <h1>Статический файл отдан из <code>public/</code></h1>
+    <p>
+      Этот файл, стили и скрипт отдаются чистым модулем <code>http</code>:
+      MIME-тип определяется по расширению, ETag и Last-Modified включают
+      кэширование, а <code>Cache-Control: max-age=60</code> разрешает кэш на минуту.
+    </p>
+    <dl>
+      <dt>Группа</dt><dd>478</dd>
+      <dt>Студент</dt><dd>Евдокимов Владислав Евгеньевич</dd>
+      <dt>Вариант</dt><dd>7</dd>
+    </dl>
+    <p id="status">Проверка API: загрузка…</p>
+    <ul>
+      <li><a href="/api/items">/api/items</a> — JSON с кэшем 60 секунд</li>
+      <li><a href="/stream">/stream</a> — стриминг файла 5 МБ</li>
+      <li><a href="/metrics">/metrics</a> — метрики сервера</li>
+    </ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

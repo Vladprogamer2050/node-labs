@@ -1,0 +1,29 @@
+{
+  "name": "lab-20-http",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab 20: HTTP request routing with the built-in http module (headers, body, routing, middleware, static, HTTPS)",
+  "main": "http-server.js",
+  "scripts": {
+    "server": "node http-server.js",
+    "headers": "node http-headers.js",
+    "body": "node http-body.js",
+    "router": "node http-router.js",
+    "advanced": "node http-advanced.js",
+    "cert": "node scripts/generate-cert.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "routing",
+    "middleware",
+    "https",
+    "lab"
+  ],
+  "author": "Evdokimov Vladislav Evgenievich, group 478",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
