@@ -1,0 +1,40 @@
+{
+  "name": "lab-22-mysql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab 22: MySQL connections, CRUD, prepared statements, errors, streaming, transactions, DAO and Koa REST API",
+  "main": "mysql-connect.js",
+  "scripts": {
+    "connect": "node mysql-connect.js",
+    "crud": "node mysql-crud.js",
+    "errors": "node mysql-errors.js",
+    "dao": "node mysql-dao.js",
+    "seed": "node scripts/seed.js",
+    "api:demo": "node scripts/api-demo.js",
+    "migrate": "node server/lib/migrate.js up",
+    "migrate:rollback": "node server/lib/migrate.js down",
+    "start": "node server/index.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\""
+  },
+  "keywords": [
+    "nodejs",
+    "mysql",
+    "mysql2",
+    "koa",
+    "rest",
+    "dao",
+    "transactions",
+    "lab"
+  ],
+  "author": "Evdokimov Vladislav Evgenievich, group 478",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mysql2": "^3.11.5"
+  }
+}
