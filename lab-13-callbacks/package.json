@@ -1,0 +1,27 @@
+{
+  "name": "lab-13-callbacks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab 13: callbacks vs promises in Node.js, hybrid module, error handling and performance benchmark",
+  "main": "fileOperations.js",
+  "scripts": {
+    "callbacks": "node test-callbacks.js",
+    "promises": "node test-promises.js",
+    "hybrid": "node test-hybrid.js",
+    "performance": "node performance.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "nodejs",
+    "callbacks",
+    "promises",
+    "async",
+    "error-handling",
+    "lab"
+  ],
+  "author": "Evdokimov Vladislav Evgenievich, group 478",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

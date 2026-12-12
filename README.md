@@ -11,6 +11,7 @@ Laboratory works #11-24 for the Node.js course.
 | Path | Lab | Topic |
 |---|---|---|
 | `index.js` (repo root) | 11 | Node.js/NPM setup, HTTP server, Git branch and Pull Request |
+| `lab-13-callbacks` | 13 | Callbacks vs promises, hybrid module, benchmark |
 | `lab-14-fs` | 14 | File system (`fs`) |
 | `lab-15-koa` | 15 | Simple server on Koa.js |
 | `lab-16-express` | 16 | Simple server on Express.js |
