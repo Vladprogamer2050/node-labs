@@ -1,0 +1,41 @@
+{
+  "name": "lab-23-mongo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab 23: MongoDB with the official Node.js driver - connection, CRUD, cursors, aggregations, indexes, transactions, change streams and a Koa REST API",
+  "main": "mongodb-connect.js",
+  "scripts": {
+    "connect": "node mongodb-connect.js",
+    "crud": "node mongodb-crud.js",
+    "advanced": "node mongodb-advanced.js",
+    "transactions": "node mongodb-transactions.js",
+    "seed": "node scripts/seed.js",
+    "start": "node server/index.js",
+    "api:demo": "node scripts/api-demo.js",
+    "ws:client": "node scripts/ws-client.js",
+    "ws:demo": "node scripts/ws-demo.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\""
+  },
+  "keywords": [
+    "nodejs",
+    "mongodb",
+    "aggregation",
+    "change-streams",
+    "transactions",
+    "koa",
+    "lab"
+  ],
+  "author": "Evdokimov Vladislav Evgenievich, group 478",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "ajv": "^8.17.1",
+    "koa": "^2.16.4",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.22.0",
+    "ws": "^8.23.2"
+  }
+}
